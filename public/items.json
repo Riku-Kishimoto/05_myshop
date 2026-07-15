@@ -2,11 +2,11 @@
   "items": [
     {
       "id": "001",
-      "name": "MacBook Air M3",
-      "image": "/images/item-dammy.webp",
-      "price": 164800,
-      "category": "ガジェット",
-      "description": "毎日使ってる相棒。軽くて持ち運びやすい。",
+      "name": "GOAT 2025 夏",
+      "image": "/images/10.png",
+      "price": 510,
+      "category": "文芸誌",
+      "description": "分厚いし、文字が小さい。",
       "status": "onsale",
       "code": "MS-001",
       "color": "ミッドナイト",
