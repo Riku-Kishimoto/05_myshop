@@ -56,11 +56,11 @@ export default function ItemDetail() {
             <dd>{item.code}</dd>
           </div>
           <div className="item-detail__spec">
-            <dt>カラー</dt>
+            <dt>著者</dt>
             <dd>{item.color}</dd>
           </div>
           <div className="item-detail__spec">
-            <dt>サイズ</dt>
+            <dt>出版</dt>
             <dd>{item.size}</dd>
           </div>
         </dl>

@@ -10,9 +10,9 @@ export default function Header({ cart }) {
           Myshop
         </Link>
         <nav className="site-header__nav">
-          <Link to="/">home</Link>
-          <Link to="/about">about</Link>
-          <Link to="/favorites">favorites</Link>
+          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+          <Link to="/favorites">Favorites</Link>
         </nav>
         <Link to="/cart" className="site-header__cart" aria-label="カート">
           <span className="site-header__cart-icon" aria-hidden="true">
