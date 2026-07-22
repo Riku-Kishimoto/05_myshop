@@ -7,7 +7,7 @@ export default function Header({ cart }) {
     <header className="site-header">
       <div className="site-header__inner">
         <Link to="/" className="site-header__logo">
-          Myshop
+          PAPER & THOUGHTS
         </Link>
         <nav className="site-header__nav">
           <Link to="/">Home</Link>

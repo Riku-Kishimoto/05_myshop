@@ -30,7 +30,7 @@ export default function Cart({ cart }) {
   if (cart.entries.length === 0) {
     return (
       <div className="page-placeholder">
-        <h2>cart</h2>
+        <h2>Cart</h2>
         <p>
           カートは空です。<Link to="/">一覧へ戻る</Link>
         </p>
@@ -40,7 +40,7 @@ export default function Cart({ cart }) {
 
   return (
     <section className="cart">
-      <h2>カート</h2>
+      <h2>Cart</h2>
       <ul className="cart-list">
         {rows.map((row) => (
           <li key={row.id} className="cart-row">
